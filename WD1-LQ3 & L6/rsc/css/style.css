@@ -1,0 +1,243 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: black;
+    line-height: 1.6;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.navbar .nav-link {
+    color: black;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: gray;
+}
+
+section.hero-section {
+    background: linear-gradient(135deg, #000000, #111111);
+    color: white;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+section.hero-section h1 {
+    font-weight: 700;
+}
+
+section.hero-section p {
+    font-size: 1.2rem;
+    opacity: 0.85;
+}
+
+.fade-in, .slide-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.show, .slide-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.highlight-video {
+    overflow: hidden;
+    border-radius: 20px;
+    position: relative;
+}
+
+.highlight-video video {
+    transition: transform 0.5s ease;
+}
+
+.highlight-video:hover video {
+    transform: scale(1.05);
+}
+
+.highlight-overlay {
+    background: linear-gradient(to top, black, rgba(0,0,0,0));
+    border-radius: 20px;
+    color: white;
+    padding: 1rem;
+}
+
+.highlight-overlay h5 {
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.highlight-overlay p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.closer-look-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    background-color: #f8f9fa;
+}
+
+.closer-look-section h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.closer-look-section .lead {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.camera-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.camera-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.camera-card h5 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.camera-card p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.pro-results-section {
+    background-color: white;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.pro-results-section h2 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: black;
+}
+
+.pro-results-scroll {
+    scroll-behavior: smooth;
+    padding-bottom: 20px;
+    display: flex;
+    gap: 1rem;
+}
+
+.pro-result-card {
+    min-width: 800px;
+    max-width: 850px;
+    color: black;
+}
+
+.pro-result-card img {
+    width: 100%;
+    height: 750px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.btn-primary {
+    background-color: #0071e3;
+    border-color: #0071e3;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: lightblue;
+    border-color: lightblue;
+}
+
+table th {
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    width: 30%;
+}
+
+table td {
+    vertical-align: middle;
+}
+
+footer {
+    font-size: 0.9rem;
+    border-top: 1px solid #ddd;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+footer img {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    
+    section.hero-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+    section.hero-section h1 {
+        font-size: 2rem;
+    }
+    section.hero-section .btn-lg {
+        font-size: 1.2rem;
+        padding: 0.75rem 1.5rem;
+    }
+
+    .highlight-video {
+        height: auto;
+    }
+    .highlight-video video {
+        height: auto;
+        border-radius: 15px;
+    }
+
+    .closer-look-section img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .camera-card {
+        margin-bottom: 30px;
+    }
+
+    .pro-result-card {
+        min-width: 300px;
+        max-width: 100%;
+    }
+    .pro-result-card img {
+        height: auto;
+        max-height: 400px;
+    }
+
+    table th, table td {
+        display: block;
+        width: 100%;
+        text-align: left;
+    }
+    table tr {
+        margin-bottom: 15px;
+        display: block;
+        border-bottom: 1px solid #ddd;
+    }
+}
